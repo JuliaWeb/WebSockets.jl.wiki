@@ -1,0 +1,1 @@
+This page will try to summarize where we stand as far as compliance with the [IETF WebSockets Protocol](https://tools.ietf.org/html/rfc6455).
